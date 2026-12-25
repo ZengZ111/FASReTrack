@@ -1,0 +1,1566 @@
+{
+  "version": 2,
+  "dataset_name": "FASReTrack-60",
+  "seed": 20260909,
+  "selection_rule": "first feasible candidate from fixed-seed stratified random sampling; no model-performance information used",
+  "selection_attempt": 5057,
+  "source_quotas": {
+    "development": {
+      "DTB70": 5,
+      "UAV20L": 1,
+      "UAV123": 6
+    },
+    "test": {
+      "DTB70": 19,
+      "UAV20L": 6,
+      "UAV123": 23
+    }
+  },
+  "minimum_development_coverage": {
+    "tiny_or_ultra": 4,
+    "occlusion_or_out_of_view": 4,
+    "similar_person": 3,
+    "fast_motion_or_motion_blur": 3
+  },
+  "available_coverage_pool": {
+    "tiny_or_ultra": 6,
+    "occlusion_or_out_of_view": 16,
+    "similar_person": 10,
+    "fast_motion_or_motion_blur": 31
+  },
+  "actual_development_coverage": {
+    "tiny_or_ultra": 4,
+    "occlusion_or_out_of_view": 4,
+    "similar_person": 4,
+    "fast_motion_or_motion_blur": 6
+  },
+  "development": [
+    "dtb70__BMX2",
+    "dtb70__ManRunning1",
+    "dtb70__MountainBike6",
+    "dtb70__SUP4",
+    "dtb70__Wakeboarding1",
+    "uav123__person22",
+    "uav123__person3",
+    "uav123__person4",
+    "uav123__person9",
+    "uav123__wakeboard8",
+    "uav123__wakeboard9",
+    "uav20l__person20"
+  ],
+  "test": [
+    "dtb70__BMX3",
+    "dtb70__BMX4",
+    "dtb70__BMX5",
+    "dtb70__Kiting",
+    "dtb70__ManRunning2",
+    "dtb70__MountainBike5",
+    "dtb70__Paragliding3",
+    "dtb70__Paragliding5",
+    "dtb70__SUP2",
+    "dtb70__SUP5",
+    "dtb70__SkateBoarding4",
+    "dtb70__Skiing1",
+    "dtb70__Skiing2",
+    "dtb70__SnowBoarding2",
+    "dtb70__SnowBoarding4",
+    "dtb70__SnowBoarding6",
+    "dtb70__Vaulting",
+    "dtb70__Wakeboarding2",
+    "dtb70__Walking",
+    "uav123__person1",
+    "uav123__person10",
+    "uav123__person11",
+    "uav123__person12",
+    "uav123__person13",
+    "uav123__person15",
+    "uav123__person16",
+    "uav123__person18",
+    "uav123__person1_s",
+    "uav123__person2",
+    "uav123__person23",
+    "uav123__person2_s",
+    "uav123__person3_s",
+    "uav123__person6",
+    "uav123__person8",
+    "uav123__wakeboard1",
+    "uav123__wakeboard10",
+    "uav123__wakeboard2",
+    "uav123__wakeboard3",
+    "uav123__wakeboard4",
+    "uav123__wakeboard5",
+    "uav123__wakeboard6",
+    "uav123__wakeboard7",
+    "uav20l__bike1",
+    "uav20l__person14",
+    "uav20l__person17",
+    "uav20l__person19",
+    "uav20l__person5",
+    "uav20l__person7"
+  ],
+  "sequences": {
+    "dtb70__BMX2": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_BMX2",
+      "frame_count": 160,
+      "visible_frame_count": 160,
+      "invisible_frame_count": 0,
+      "language_sha256": "35c92567cc9ac4ea4c9551120ada8a21aeeecd1558077ab488395304ec6df93a",
+      "groundtruth_sha256": "b712a3da71ba053f65490096a24b6978056dfc44478da1e78799d76351a49958",
+      "size_group": "normal",
+      "median_effective_size": 38.1637094259,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "similar_person",
+        "fast_motion",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "development"
+    },
+    "dtb70__BMX3": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_BMX3",
+      "frame_count": 121,
+      "visible_frame_count": 121,
+      "invisible_frame_count": 0,
+      "language_sha256": "af72724ed80ca8cb84bb994bd275f2780d88bcac65e4364764ebe10c182361c0",
+      "groundtruth_sha256": "3d17b28ff408c92658fd9a6c07ed95b741cf9341e78c8d3394bd3cd70e006b55",
+      "size_group": "normal",
+      "median_effective_size": 42.3733406755,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "dtb70__BMX4": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_BMX4",
+      "frame_count": 364,
+      "visible_frame_count": 364,
+      "invisible_frame_count": 0,
+      "language_sha256": "d6b22f4357ace61a4423ac852d5f9bfcaf089d4da210889d6dbae4b97fb45c3d",
+      "groundtruth_sha256": "f38e92a1333430bb1c863ccff1c784166a3ef7aee4721be18bd92c3e5ddf7b93",
+      "size_group": "normal",
+      "median_effective_size": 51.2713272257,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "similar_person",
+        "fast_motion",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "dtb70__BMX5": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_BMX5",
+      "frame_count": 277,
+      "visible_frame_count": 277,
+      "invisible_frame_count": 0,
+      "language_sha256": "a627e31d59671aa54d45642ae7d6d7d4f1397a62f01de57b94b6dd0760d432ff",
+      "groundtruth_sha256": "cb08caae9d647b97a1214118ba99e13cf5424f67bab090b86bc03f4970936890",
+      "size_group": "normal",
+      "median_effective_size": 33.5410196625,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion",
+        "motion_blur",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "dtb70__Kiting": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_Kiting",
+      "frame_count": 129,
+      "visible_frame_count": 129,
+      "invisible_frame_count": 0,
+      "language_sha256": "ee4e3e77e0b3d706d54f0ce45c823a06bc7607eb0c0978ebbc7c08baa57d0cf6",
+      "groundtruth_sha256": "679d66317c3c002a71b45d07648e71398a66518c87c2c3382af4e4b28fa13f23",
+      "size_group": "small",
+      "median_effective_size": 19.7737199333,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion",
+        "motion_blur",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "dtb70__ManRunning1": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_ManRunning1",
+      "frame_count": 619,
+      "visible_frame_count": 619,
+      "invisible_frame_count": 0,
+      "language_sha256": "1fe079c4e1c2352da1813f80cd128c13fb38c33fae07714bd3753f05620e762a",
+      "groundtruth_sha256": "3ef23db0a0828145aa9a73a2122361fd1aa37932dec694984583040611216d16",
+      "size_group": "normal",
+      "median_effective_size": 59.0338885726,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "occlusion"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "development"
+    },
+    "dtb70__ManRunning2": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_ManRunning2",
+      "frame_count": 260,
+      "visible_frame_count": 260,
+      "invisible_frame_count": 0,
+      "language_sha256": "e63daedd9ed9ea5296e9129d060665cb4ec05fa0ef4680b7c731958c31c8081b",
+      "groundtruth_sha256": "5d4527f1d0817245df1dae095369c2e89d44dffe7cb44f81e1cceda2daf6a1b6",
+      "size_group": "normal",
+      "median_effective_size": 44.8330235429,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__MountainBike5": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_MountainBike5",
+      "frame_count": 107,
+      "visible_frame_count": 107,
+      "invisible_frame_count": 0,
+      "language_sha256": "90f2c1cff70fb80ac3bc2c720033d43e619c96f7c2c144e472be8735fd3d52e8",
+      "groundtruth_sha256": "571643f258890a5a806dfee50910bace4e26c9e5e932fbcdde6a897fcb6e255a",
+      "size_group": "normal",
+      "median_effective_size": 36.4691650576,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "dtb70__MountainBike6": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_MountainBike6",
+      "frame_count": 81,
+      "visible_frame_count": 81,
+      "invisible_frame_count": 0,
+      "language_sha256": "569c2f45f81e45c60521347b07f1cf86181111ab957b3d3e2225ec0d6bfa9c08",
+      "groundtruth_sha256": "690109704e783932df95e716fec093bd7d95ef6a11fdad65cddf31af6931e0b3",
+      "size_group": "small",
+      "median_effective_size": 27.4954541697,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "similar_person",
+        "fast_motion",
+        "motion_blur",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 1
+      },
+      "split": "development"
+    },
+    "dtb70__Paragliding3": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_Paragliding3",
+      "frame_count": 211,
+      "visible_frame_count": 211,
+      "invisible_frame_count": 0,
+      "language_sha256": "a5d4da29a4772496015118828959d79dc2f557069af3bbc812fb7d207a82a6a1",
+      "groundtruth_sha256": "a8eedc4ae2459b2f6968ecf2ede5e6962ce7afa8279503904380dd72f0b6a5b3",
+      "size_group": "small",
+      "median_effective_size": 21.9488040676,
+      "tiny_or_ultra_ratio": 0.0473933649,
+      "attributes": [
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "dtb70__Paragliding5": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_Paragliding5",
+      "frame_count": 220,
+      "visible_frame_count": 220,
+      "invisible_frame_count": 0,
+      "language_sha256": "a5d4da29a4772496015118828959d79dc2f557069af3bbc812fb7d207a82a6a1",
+      "groundtruth_sha256": "2e82ce2ee2eb3675d6058ff651b956cf273e83df47f2bfac8ae2606e641d9b9c",
+      "size_group": "small",
+      "median_effective_size": 24.212586266,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__SUP2": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_SUP2",
+      "frame_count": 133,
+      "visible_frame_count": 133,
+      "invisible_frame_count": 0,
+      "language_sha256": "71e2cdad8a6b272322130ddc2d71c61aae4ef16cbd3ad3cca4e66b65aa0fd5ae",
+      "groundtruth_sha256": "d9ecdd5309c1b4b613c5ab017086c26cf49a17cc6db37fdaf6cdadf89fae6756",
+      "size_group": "small",
+      "median_effective_size": 31.432467291,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "similar_person",
+        "fast_motion",
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__SUP4": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_SUP4",
+      "frame_count": 295,
+      "visible_frame_count": 295,
+      "invisible_frame_count": 0,
+      "language_sha256": "37338df9a0f31a5414ce2b6612223f01ceaa6878b2410d5ca8749d5e0eaa6aa0",
+      "groundtruth_sha256": "ca08b0aa41963d883506c1f9d92e33c3cb706bff1b3b6f1bc7d72b35837d9908",
+      "size_group": "normal",
+      "median_effective_size": 72.275514526,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "development"
+    },
+    "dtb70__SUP5": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_SUP5",
+      "frame_count": 222,
+      "visible_frame_count": 222,
+      "invisible_frame_count": 0,
+      "language_sha256": "e088810eadf9d04f2cadc1176c23fb3a299767a8674f9dddde9c5b4ae263649f",
+      "groundtruth_sha256": "fe009f22db82f8a27e69c284ea5954fbf5ee10f8abcb47ce8baf6120ebbae360",
+      "size_group": "normal",
+      "median_effective_size": 33.3166624979,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion",
+        "motion_blur",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "dtb70__SkateBoarding4": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_SkateBoarding4",
+      "frame_count": 201,
+      "visible_frame_count": 201,
+      "invisible_frame_count": 0,
+      "language_sha256": "150daabf817556ad337e2cfb8449fd37b1ab513149c8197aabe6297ddc1e8cc4",
+      "groundtruth_sha256": "8699f50115da413cee77ef74f290c43fc9c74742b0c00f27bda8a83ed53ba6df",
+      "size_group": "small",
+      "median_effective_size": 24.0,
+      "tiny_or_ultra_ratio": 0.1741293532,
+      "attributes": [
+        "fast_motion",
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__Skiing1": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_Skiing1",
+      "frame_count": 87,
+      "visible_frame_count": 87,
+      "invisible_frame_count": 0,
+      "language_sha256": "0748cf22fc7d5ded788eb2708f98875dbbfdd05a52e6f2a915f0b6fac04e631e",
+      "groundtruth_sha256": "ead611a5fe74825c0fd0ff7694cdbe53a4c9e471c220c232700ef66b7cd50f66",
+      "size_group": "small",
+      "median_effective_size": 29.9332590942,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__Skiing2": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_Skiing2",
+      "frame_count": 178,
+      "visible_frame_count": 178,
+      "invisible_frame_count": 0,
+      "language_sha256": "171b71de8af0eae16ff407b1b585e50821fb52f0de9acf4c661c1158a947804e",
+      "groundtruth_sha256": "47b06c2975efb53e226dfd0896b8bc5a67b90306bdd56ea0721305b937b2faa5",
+      "size_group": "normal",
+      "median_effective_size": 34.8245602987,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__SnowBoarding2": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_SnowBoarding2",
+      "frame_count": 117,
+      "visible_frame_count": 117,
+      "invisible_frame_count": 0,
+      "language_sha256": "3573a53ea0ba141a906f723d8f482e2be2a033a33a9c1cdc0f527a6115371e56",
+      "groundtruth_sha256": "020a3aecb0b011b89ea864b9b49c849c1649f9f6cabaadf512d3724ec3502c09",
+      "size_group": "small",
+      "median_effective_size": 28.7228132327,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__SnowBoarding4": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_SnowBoarding4",
+      "frame_count": 109,
+      "visible_frame_count": 109,
+      "invisible_frame_count": 0,
+      "language_sha256": "4fcafab23343c5951ed127f59a2b04b244c5c6d986d53c731dce198eb66f1159",
+      "groundtruth_sha256": "59f0f3b9bf999be76c53b502a031555284cd53f46ea372c6ba7e7a5152fc5f8b",
+      "size_group": "small",
+      "median_effective_size": 23.0651251893,
+      "tiny_or_ultra_ratio": 0.3577981651,
+      "attributes": [
+        "fast_motion"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__SnowBoarding6": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_SnowBoarding6",
+      "frame_count": 100,
+      "visible_frame_count": 100,
+      "invisible_frame_count": 0,
+      "language_sha256": "d863fbe97dec55c10ace838fdc2e9d7f42f10f50204ca48849c271a229cd497f",
+      "groundtruth_sha256": "f6bdf2cb1746d610d2a9f061007c3f38ade97d80a145cb51b9a7b2d7362c0c28",
+      "size_group": "small",
+      "median_effective_size": 29.4469825154,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "fast_motion"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__Vaulting": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_Vaulting",
+      "frame_count": 171,
+      "visible_frame_count": 171,
+      "invisible_frame_count": 0,
+      "language_sha256": "bbcffe9018d6f84adfa46d0cf1f36ff63bca36a744045c477fc89c748556c964",
+      "groundtruth_sha256": "f74045c81def4f17965eb1a0dd69cc93a07edb5397b61edfed2fe392dc0d5389",
+      "size_group": "normal",
+      "median_effective_size": 86.6689102274,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "dtb70__Wakeboarding1": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_Wakeboarding1",
+      "frame_count": 77,
+      "visible_frame_count": 77,
+      "invisible_frame_count": 0,
+      "language_sha256": "66452de3d66b9f436c44ed9bdd46216b0707198ff37c481597f7ef083d293b5a",
+      "groundtruth_sha256": "64e4634125e1c32366219a6a9e79e69a51c4942f908a3b34a1c350be9288cd07",
+      "size_group": "tiny",
+      "median_effective_size": 14.2302494708,
+      "tiny_or_ultra_ratio": 0.8051948052,
+      "attributes": [
+        "motion_blur",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 1,
+        "background_clutter": 1
+      },
+      "split": "development"
+    },
+    "dtb70__Wakeboarding2": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_Wakeboarding2",
+      "frame_count": 76,
+      "visible_frame_count": 76,
+      "invisible_frame_count": 0,
+      "language_sha256": "d4d9dc139d26f4e140a0c808124ef6c9d3c972e5a4b7f037dd94b7074b6d0633",
+      "groundtruth_sha256": "f02fb331fe83ebde97390d3823bf330831b787b2620fb689db916d2b186a541d",
+      "size_group": "small",
+      "median_effective_size": 16.1553443409,
+      "tiny_or_ultra_ratio": 0.4736842105,
+      "attributes": [
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "dtb70__Walking": {
+      "source": "DTB70",
+      "relative_path": "sequences/DTB70_Walking",
+      "frame_count": 395,
+      "visible_frame_count": 395,
+      "invisible_frame_count": 0,
+      "language_sha256": "aaae82048d66294ddb2ed414fe29ee4d5e8862b9d30c29512e6e3487d0663609",
+      "groundtruth_sha256": "bec729aaf27bb9463381a38557b69e44245baba8cfb9d4c4514ea086b32ae85b",
+      "size_group": "small",
+      "median_effective_size": 25.2388589282,
+      "tiny_or_ultra_ratio": 0.2556962025,
+      "attributes": [
+        "similar_person",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "uav123__person1": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person1",
+      "frame_count": 799,
+      "visible_frame_count": 799,
+      "invisible_frame_count": 0,
+      "language_sha256": "23b1fe7248a1dc4af66ee8dc978e95c7d90ed64e57519ce45aaac77a6970a22a",
+      "groundtruth_sha256": "4de85731e430f1b1dd0b2776af93808e141c7392450408a7cc99cf1e1b4dc056",
+      "size_group": "normal",
+      "median_effective_size": 34.5325932997,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person10": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person10",
+      "frame_count": 1021,
+      "visible_frame_count": 855,
+      "invisible_frame_count": 166,
+      "language_sha256": "01d5854779757edee64e3c7d3cac530430c8f88a13dbe1ec48572218d0f17733",
+      "groundtruth_sha256": "0493104e9b70055efb6e663543ca25ede3079b5b586b76638cdcdb09fe9486f7",
+      "size_group": "normal",
+      "median_effective_size": 32.1753010864,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "out_of_view"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 1,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person11": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person11",
+      "frame_count": 721,
+      "visible_frame_count": 721,
+      "invisible_frame_count": 0,
+      "language_sha256": "62d8897225dfe411216c89b01b3c5ad320b6c2d0379453968649e0eb929b0c2c",
+      "groundtruth_sha256": "54fb99e9731e86d15b260b3b1d2fdfa70cd4c557e42e35155423ccf1151c2af6",
+      "size_group": "small",
+      "median_effective_size": 28.2754310312,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "occlusion",
+        "similar_person"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person12": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person12",
+      "frame_count": 1621,
+      "visible_frame_count": 1548,
+      "invisible_frame_count": 73,
+      "language_sha256": "9d95acb388367d7e70534957e7fa22f32f8bc6643847019370300e5362f8ff9d",
+      "groundtruth_sha256": "478d031b874a15582370176048d54015cf33a74b1ba0196c6b173f3444d8911a",
+      "size_group": "small",
+      "median_effective_size": 28.0401497856,
+      "tiny_or_ultra_ratio": 0.0135658915,
+      "attributes": [
+        "occlusion"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person13": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person13",
+      "frame_count": 883,
+      "visible_frame_count": 883,
+      "invisible_frame_count": 0,
+      "language_sha256": "565ff267e9e4f5514d58c95379068a9da3809d56685b61ec7b72767dac655f6b",
+      "groundtruth_sha256": "fd742be7136190738e800f01ce208bc967954e96a8f9dbabee22df6e5fdeb710",
+      "size_group": "small",
+      "median_effective_size": 30.0416377716,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person15": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person15",
+      "frame_count": 1339,
+      "visible_frame_count": 1339,
+      "invisible_frame_count": 0,
+      "language_sha256": "56f0f0f28efe2637631eba40ce0dc06ef7a7ee688d3e268f82b548d8e0171331",
+      "groundtruth_sha256": "a6ba3e31a452ff17a2cbd974b909480a7b73ca672a19da77996352ae69edf362",
+      "size_group": "small",
+      "median_effective_size": 21.3541565041,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "similar_person"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person16": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person16",
+      "frame_count": 1147,
+      "visible_frame_count": 1038,
+      "invisible_frame_count": 109,
+      "language_sha256": "fc0ce24d0963c61646954006ac974ff5c25b5085fe96c05b7043bbdb3a00516f",
+      "groundtruth_sha256": "b57da4efb9cd1f335871190d2304be401708a28190116476176f50d089fa4581",
+      "size_group": "small",
+      "median_effective_size": 22.7980262304,
+      "tiny_or_ultra_ratio": 0.0500963391,
+      "attributes": [
+        "occlusion"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person18": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person18",
+      "frame_count": 1393,
+      "visible_frame_count": 1393,
+      "invisible_frame_count": 0,
+      "language_sha256": "1e6d7642c993c8f0028c2c666c4e4bf7f72b8ef87fba35e23b1c19e87339aef3",
+      "groundtruth_sha256": "f5be9c8b07b85e64403769cf68b2df7c094830648c898b40364242f96a9407e6",
+      "size_group": "normal",
+      "median_effective_size": 95.6660859448,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "occlusion"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person1_s": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person1_s",
+      "frame_count": 1600,
+      "visible_frame_count": 1600,
+      "invisible_frame_count": 0,
+      "language_sha256": "d4a7a53bb679c5f18d09d4facd7867fc61867d972d403095c9a3a8f92e64c36b",
+      "groundtruth_sha256": "1a49e8fd5da33bed46b45210ef51a11b22e8b14f45a4d9afef67e8d7438b642a",
+      "size_group": "normal",
+      "median_effective_size": 42.6013497186,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "uav123__person2": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person2",
+      "frame_count": 2623,
+      "visible_frame_count": 2623,
+      "invisible_frame_count": 0,
+      "language_sha256": "f882113abdd66065ebbccadaaa88148836968a675ce4f7cfebd2069f3bdc53d8",
+      "groundtruth_sha256": "bd42e00a3e84b81ab7e33bb0315a91528436dc5e640337ff53e90c339471dec2",
+      "size_group": "small",
+      "median_effective_size": 29.9541316015,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person22": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person22",
+      "frame_count": 199,
+      "visible_frame_count": 199,
+      "invisible_frame_count": 0,
+      "language_sha256": "bc0a5d8d1d07a1651914b403f0c955dc815a998dfa0a4b44a10befd970927c66",
+      "groundtruth_sha256": "5f68b5735341a3583b4794e8dfad39e4769e62d8b9195afb45706caad4f2b588",
+      "size_group": "tiny",
+      "median_effective_size": 12.8062484749,
+      "tiny_or_ultra_ratio": 1.0,
+      "attributes": [
+        "similar_person",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "development"
+    },
+    "uav123__person23": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person23",
+      "frame_count": 397,
+      "visible_frame_count": 397,
+      "invisible_frame_count": 0,
+      "language_sha256": "a56208d6bde9a76fdba4a0255cbff3ebf6f08735ee2d8ceedb18b3d26cabdd75",
+      "groundtruth_sha256": "db5ab34e0f064a6e6a183d9f6b2d11de971a14efc9e8cc86d23076d0735ea3d0",
+      "size_group": "normal",
+      "median_effective_size": 41.662333108,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person2_s": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person2_s",
+      "frame_count": 250,
+      "visible_frame_count": 250,
+      "invisible_frame_count": 0,
+      "language_sha256": "0ff766a8a0ae957d54cd61f0d574f4c36db430aea0283de2a51483355503e7e3",
+      "groundtruth_sha256": "602b9ad6a51bd4b76d7c56a75648e588ba6259b688bccc5ac81df94c222d9a11",
+      "size_group": "normal",
+      "median_effective_size": 53.1034843777,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "uav123__person3": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person3",
+      "frame_count": 643,
+      "visible_frame_count": 643,
+      "invisible_frame_count": 0,
+      "language_sha256": "f882113abdd66065ebbccadaaa88148836968a675ce4f7cfebd2069f3bdc53d8",
+      "groundtruth_sha256": "12c33a81acaebf41f29708d24be0d4069db0d3c7dc2d1cf6cbf69c0e08cebe63",
+      "size_group": "small",
+      "median_effective_size": 26.3248931622,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "development"
+    },
+    "uav123__person3_s": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person3_s",
+      "frame_count": 505,
+      "visible_frame_count": 505,
+      "invisible_frame_count": 0,
+      "language_sha256": "0ff766a8a0ae957d54cd61f0d574f4c36db430aea0283de2a51483355503e7e3",
+      "groundtruth_sha256": "c23c1dbaba626f1d042475c8dae92f073f43261a9fa1a90cd6383621818b8eb1",
+      "size_group": "normal",
+      "median_effective_size": 49.8397431775,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "occlusion",
+        "fast_motion",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "uav123__person4": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person4",
+      "frame_count": 2743,
+      "visible_frame_count": 2743,
+      "invisible_frame_count": 0,
+      "language_sha256": "dffa8d93a674855415b19efb41124b980a3232e7420e7b480352f15338b934b3",
+      "groundtruth_sha256": "43700ee8363d1cd5cc5cf9bab2ac838456728f46566109a06d4c923136a6cf04",
+      "size_group": "normal",
+      "median_effective_size": 41.2674205639,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "occlusion"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "development"
+    },
+    "uav123__person6": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person6",
+      "frame_count": 901,
+      "visible_frame_count": 901,
+      "invisible_frame_count": 0,
+      "language_sha256": "26e849f5a9c1f4efd274b82f19d7250453e6ecb31711ffd5fc1cd72575d83470",
+      "groundtruth_sha256": "365f9b39dbac6e009cba6d7ea8ea587919e04c6dfae989aed3ead617fd4a98e1",
+      "size_group": "small",
+      "median_effective_size": 31.0684727658,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person8": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person8",
+      "frame_count": 1525,
+      "visible_frame_count": 1445,
+      "invisible_frame_count": 80,
+      "language_sha256": "a30bab812cca6adcd8081a923edc92862dd1937b74d4daf55d8fe2ba34f92a13",
+      "groundtruth_sha256": "88d02ec32b69a58a77b6e8193627a19d9b89a8ef38246b80010285b6bfa63e80",
+      "size_group": "normal",
+      "median_effective_size": 64.0624695122,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "out_of_view"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 1,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__person9": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_person9",
+      "frame_count": 661,
+      "visible_frame_count": 623,
+      "invisible_frame_count": 38,
+      "language_sha256": "1b714df6cc9893967b0d676e13d0402b2c7a78632e5e22e2c2c838e1aacfa126",
+      "groundtruth_sha256": "f6400176266af4d0f79911b932e4317b0b535fd9ee116b070a7d760ce3a5e290",
+      "size_group": "normal",
+      "median_effective_size": 36.235341864,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "out_of_view"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 1,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "development"
+    },
+    "uav123__wakeboard1": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard1",
+      "frame_count": 421,
+      "visible_frame_count": 421,
+      "invisible_frame_count": 0,
+      "language_sha256": "9ba97501de4661f301b389107a7182b3d1de35c1b5c6e362f5b07e2bed1e253e",
+      "groundtruth_sha256": "55fe028e00fccf864882d54f1fb740faf36f47f738a7dd196f87b4e3148f2a33",
+      "size_group": "normal",
+      "median_effective_size": 37.3095162124,
+      "tiny_or_ultra_ratio": 0.0997624703,
+      "attributes": [
+        "fast_motion",
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__wakeboard10": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard10",
+      "frame_count": 469,
+      "visible_frame_count": 469,
+      "invisible_frame_count": 0,
+      "language_sha256": "9040585276138ccf9db152e13a930219e4840fc9abbdb8340eb9c5621c62c3ce",
+      "groundtruth_sha256": "da44fbd304fc67613be28b2ae280a4e961d8e391e977c7ffda7b76ff868d0138",
+      "size_group": "tiny",
+      "median_effective_size": 10.2225241501,
+      "tiny_or_ultra_ratio": 0.7078891258,
+      "attributes": [
+        "motion_blur",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 1,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "uav123__wakeboard2": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard2",
+      "frame_count": 733,
+      "visible_frame_count": 733,
+      "invisible_frame_count": 0,
+      "language_sha256": "3a069bd0027c3cbc052218ab71809cd930637b34b9ebd906af97903665dcbd32",
+      "groundtruth_sha256": "806512d13b324ef24936d45e794d1c661a25a2c26919bf383f7e0b19d438ac38",
+      "size_group": "small",
+      "median_effective_size": 25.7196422992,
+      "tiny_or_ultra_ratio": 0.0286493861,
+      "attributes": [
+        "fast_motion",
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__wakeboard3": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard3",
+      "frame_count": 823,
+      "visible_frame_count": 823,
+      "invisible_frame_count": 0,
+      "language_sha256": "3a069bd0027c3cbc052218ab71809cd930637b34b9ebd906af97903665dcbd32",
+      "groundtruth_sha256": "5e775cb0f45e853fad434cef0b38d3abc148be4d2a13124638ec2ba63dcdf6b5",
+      "size_group": "tiny",
+      "median_effective_size": 13.2003787824,
+      "tiny_or_ultra_ratio": 0.6014580802,
+      "attributes": [
+        "fast_motion"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__wakeboard4": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard4",
+      "frame_count": 697,
+      "visible_frame_count": 697,
+      "invisible_frame_count": 0,
+      "language_sha256": "3a069bd0027c3cbc052218ab71809cd930637b34b9ebd906af97903665dcbd32",
+      "groundtruth_sha256": "6f53c74dbac91896ea9a57a4972cb453898fe229341fbb2c4a7a137c91b582b9",
+      "size_group": "small",
+      "median_effective_size": 25.2289516231,
+      "tiny_or_ultra_ratio": 0.0014347202,
+      "attributes": [
+        "fast_motion",
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__wakeboard5": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard5",
+      "frame_count": 1675,
+      "visible_frame_count": 1675,
+      "invisible_frame_count": 0,
+      "language_sha256": "3a069bd0027c3cbc052218ab71809cd930637b34b9ebd906af97903665dcbd32",
+      "groundtruth_sha256": "f367b9192e00e02e43f3c7cadf8ad9e36c1e020070c10d1f5276a7bb1466e939",
+      "size_group": "small",
+      "median_effective_size": 22.3494966386,
+      "tiny_or_ultra_ratio": 0.4352238806,
+      "attributes": [
+        "occlusion",
+        "fast_motion",
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__wakeboard6": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard6",
+      "frame_count": 1165,
+      "visible_frame_count": 1165,
+      "invisible_frame_count": 0,
+      "language_sha256": "3a069bd0027c3cbc052218ab71809cd930637b34b9ebd906af97903665dcbd32",
+      "groundtruth_sha256": "694e553cbd34381f15f27b11087bd53b62e7940fddf32607bea53adf6a32fcae",
+      "size_group": "small",
+      "median_effective_size": 17.1026313765,
+      "tiny_or_ultra_ratio": 0.3725321888,
+      "attributes": [
+        "fast_motion"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav123__wakeboard7": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard7",
+      "frame_count": 199,
+      "visible_frame_count": 199,
+      "invisible_frame_count": 0,
+      "language_sha256": "3a069bd0027c3cbc052218ab71809cd930637b34b9ebd906af97903665dcbd32",
+      "groundtruth_sha256": "31b2a5833af7b5c2f8a7cfe1fe59d42847a54f35eff69349bf411f21fe63ce9a",
+      "size_group": "small",
+      "median_effective_size": 20.591260282,
+      "tiny_or_ultra_ratio": 0.3869346734,
+      "attributes": [
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "uav123__wakeboard8": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard8",
+      "frame_count": 1543,
+      "visible_frame_count": 1543,
+      "invisible_frame_count": 0,
+      "language_sha256": "3a069bd0027c3cbc052218ab71809cd930637b34b9ebd906af97903665dcbd32",
+      "groundtruth_sha256": "0f6f9efa4bd1a44b461ec5d538a8f37467ac04feed5d54ab276689a9c970e8e8",
+      "size_group": "tiny",
+      "median_effective_size": 9.2870878105,
+      "tiny_or_ultra_ratio": 0.8651976669,
+      "attributes": [
+        "fast_motion",
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "development"
+    },
+    "uav123__wakeboard9": {
+      "source": "UAV123",
+      "relative_path": "sequences/UAV123_wakeboard9",
+      "frame_count": 355,
+      "visible_frame_count": 355,
+      "invisible_frame_count": 0,
+      "language_sha256": "3a069bd0027c3cbc052218ab71809cd930637b34b9ebd906af97903665dcbd32",
+      "groundtruth_sha256": "fb2d48705f143134676d3c3d8936b3b989a3b83920a12168e8d892d0166c3e80",
+      "size_group": "tiny",
+      "median_effective_size": 10.0,
+      "tiny_or_ultra_ratio": 1.0,
+      "attributes": [
+        "fast_motion",
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "development"
+    },
+    "uav20l__bike1": {
+      "source": "UAV20L",
+      "relative_path": "sequences/UAV20L_bike1",
+      "frame_count": 3085,
+      "visible_frame_count": 3085,
+      "invisible_frame_count": 0,
+      "language_sha256": "34341eb640aa711727f0c81f9982d7cd1715b6598f2bc782003d202e8dce3a0c",
+      "groundtruth_sha256": "f16e2de3a4729832b1028b000724970fae91293ad08d8c0eeed63f9969b6c11c",
+      "size_group": "normal",
+      "median_effective_size": 36.9932426262,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav20l__person14": {
+      "source": "UAV20L",
+      "relative_path": "sequences/UAV20L_person14",
+      "frame_count": 2923,
+      "visible_frame_count": 2885,
+      "invisible_frame_count": 38,
+      "language_sha256": "d3e28ae1a53a8fbc97d7201b6d2c18ad9bcbb5bae4cef1dad849d06a458f610d",
+      "groundtruth_sha256": "5787ac793ecf38f25efa7fce3144c188d271ca854c0b69f5684b7c58505c1c47",
+      "size_group": "small",
+      "median_effective_size": 17.8605710995,
+      "tiny_or_ultra_ratio": 0.1060658579,
+      "attributes": [
+        "occlusion",
+        "similar_person",
+        "fast_motion",
+        "motion_blur"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 1,
+        "motion_blur": 1,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav20l__person17": {
+      "source": "UAV20L",
+      "relative_path": "sequences/UAV20L_person17",
+      "frame_count": 2347,
+      "visible_frame_count": 2289,
+      "invisible_frame_count": 58,
+      "language_sha256": "5170c50216353f086b0d9c0ae89a9bd98a4288b3dc8e13c7194fae131948200c",
+      "groundtruth_sha256": "db818e3c62bcc11abc79fbd9e7c324cf5340b5335ed7c7aa6916e605d07d687a",
+      "size_group": "small",
+      "median_effective_size": 22.360679775,
+      "tiny_or_ultra_ratio": 0.0065530799,
+      "attributes": [
+        "occlusion",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "uav20l__person19": {
+      "source": "UAV20L",
+      "relative_path": "sequences/UAV20L_person19",
+      "frame_count": 4357,
+      "visible_frame_count": 4006,
+      "invisible_frame_count": 351,
+      "language_sha256": "1e6d7642c993c8f0028c2c666c4e4bf7f72b8ef87fba35e23b1c19e87339aef3",
+      "groundtruth_sha256": "2d4508a3098114e79a7df925883bc6046cfcc9ccbce7ebbbc4651685a326686e",
+      "size_group": "small",
+      "median_effective_size": 29.2916370318,
+      "tiny_or_ultra_ratio": 0.0229655517,
+      "attributes": [
+        "occlusion",
+        "out_of_view",
+        "fast_motion",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 1,
+        "similar_person": 0,
+        "fast_motion": 1,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "test"
+    },
+    "uav20l__person20": {
+      "source": "UAV20L",
+      "relative_path": "sequences/UAV20L_person20",
+      "frame_count": 1783,
+      "visible_frame_count": 1783,
+      "invisible_frame_count": 0,
+      "language_sha256": "1e6d7642c993c8f0028c2c666c4e4bf7f72b8ef87fba35e23b1c19e87339aef3",
+      "groundtruth_sha256": "1ec1ff4f1fd8d5b2070d1da05fbbb5a9be4df719897b4b88d76aca72132a9a2a",
+      "size_group": "normal",
+      "median_effective_size": 120.3764927218,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [
+        "occlusion",
+        "similar_person",
+        "background_clutter"
+      ],
+      "attribute_flags": {
+        "occlusion": 1,
+        "out_of_view": 0,
+        "similar_person": 1,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 1
+      },
+      "split": "development"
+    },
+    "uav20l__person5": {
+      "source": "UAV20L",
+      "relative_path": "sequences/UAV20L_person5",
+      "frame_count": 2101,
+      "visible_frame_count": 2101,
+      "invisible_frame_count": 0,
+      "language_sha256": "26e849f5a9c1f4efd274b82f19d7250453e6ecb31711ffd5fc1cd72575d83470",
+      "groundtruth_sha256": "9b61785419e132589e8bc959ec9f627c79487fa20aa8f4f6b57f1fed2b40d3dd",
+      "size_group": "normal",
+      "median_effective_size": 37.6297754445,
+      "tiny_or_ultra_ratio": 0.0,
+      "attributes": [],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 0,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    },
+    "uav20l__person7": {
+      "source": "UAV20L",
+      "relative_path": "sequences/UAV20L_person7",
+      "frame_count": 2065,
+      "visible_frame_count": 1995,
+      "invisible_frame_count": 70,
+      "language_sha256": "9cec84d203b52f2d8ecf369643afe9239d4421097a7d8cda736bd8b75c357a50",
+      "groundtruth_sha256": "7a67dd0533093bf4156a7d5618c9a2e5b1ceb1f151332c7468778af8e6f6e4c8",
+      "size_group": "normal",
+      "median_effective_size": 36.9188298839,
+      "tiny_or_ultra_ratio": 0.0080200501,
+      "attributes": [
+        "out_of_view"
+      ],
+      "attribute_flags": {
+        "occlusion": 0,
+        "out_of_view": 1,
+        "similar_person": 0,
+        "fast_motion": 0,
+        "motion_blur": 0,
+        "background_clutter": 0
+      },
+      "split": "test"
+    }
+  }
+}

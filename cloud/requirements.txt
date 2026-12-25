@@ -1,0 +1,16 @@
+torch
+torchvision
+transformers
+bitsandbytes
+accelerate
+loguru
+msgpack
+tinyrpc==1.1.7
+Pillow
+requests
+opencv-python
+numpy
+gevent
+werkzeug
+ultralytics
+# Install GroundingDINO separately from its official source.

@@ -1,0 +1,4 @@
+numpy
+opencv-python
+loguru
+# Install the board-compatible RKNN Toolkit Lite2 runtime separately.

@@ -1,0 +1,6 @@
+Pillow
+loguru
+requests
+tinyrpc==1.1.7
+msgpack
+torch
