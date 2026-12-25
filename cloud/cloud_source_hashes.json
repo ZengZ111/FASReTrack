@@ -1,0 +1,9 @@
+{
+  "cloud_track/foundation_model_wrappers/llava_wrapper.py": "23e957743ab5d36c80d3f9c0f476e5da7b32bdcd0d1bd99f27891299e685586a",
+  "cloud_track/foundation_model_wrappers/paligemma_wrapper.py": "bbadc94e0c2efe980af50c09e69f247c249165f59ab241caa8f839b42f257429",
+  "cloud_track/foundation_model_wrappers/detector_vlm_pipeline.py": "1ac9a0d6612a44b9e333218f33d9512c78e859c51ccc6621d8fd49c64853ac92",
+  "cloud_track/cli.py": "f6c20d2d0e9040d4ca1c525f0a3ff2bba6bec8c24e7ed4a412b70f1a380bc469",
+  "cloud_track/rpc_communication/rpc_server.py": "085639f327d3a22b753f193864aee729fe713d898207245d0876129aad4d2e5e",
+  "cloud_track/rpc_communication/utils.py": "237ef1ae12cf0735fabdadf96dc6822a44300fb4154ea115c64fd1406823ea57",
+  "cloud_track/foundation_model_wrappers/wrapper_base.py": "c9302faac74b7f0a27a28c438a3e4e6dcbc67d05a378f77bbb3b2a4a499f0de9"
+}
